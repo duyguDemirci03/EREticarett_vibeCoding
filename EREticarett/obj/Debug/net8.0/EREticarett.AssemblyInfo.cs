@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EREticarett")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6d237fd5a612ea422397dca35710d37b2e022aa5")]
 [assembly: System.Reflection.AssemblyProductAttribute("EREticarett")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EREticarett")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

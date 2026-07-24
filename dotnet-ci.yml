@@ -1,4 +1,4 @@
-ï»¿name: .NET CI
+name: .NET CI
 
 on:
   push:
@@ -23,11 +23,11 @@ jobs:
         with:
           dotnet-version: "8.0.x"
 
-      - name: BaÄŸÄ±mlÄ±lÄ±klarÄ± yÃ¼kle
+      - name: Bağımlılıkları yükle
         run: dotnet restore
 
       - name: Projeyi derle
         run: dotnet build --configuration Release --no-restore
 
-      - name: Testleri Ã§alÄ±ÅŸtÄ±r
+      - name: Testleri çalıştır
         run: dotnet test --configuration Release --no-build --verbosity normal
