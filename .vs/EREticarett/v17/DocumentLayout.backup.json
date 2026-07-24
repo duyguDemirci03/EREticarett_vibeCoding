@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\HP\\source\\repos\\EREticarett\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|c:\\users\\hp\\source\\repos\\ereticarett\\ereticarett\\github\\workflows\\dotnet-ci.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|solutionrelative:ereticarett\\github\\workflows\\dotnet-ci.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{03E42DAC-CC5B-414E-A927-B8C187F3D89C}|NewFolder1{03E42DAC-CC5B-414E-A927-B8C187F3D89C}|C:\\Users\\HP\\source\\repos\\EREticarett\\dotnet-ci.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{03E42DAC-CC5B-414E-A927-B8C187F3D89C}|NewFolder1{03E42DAC-CC5B-414E-A927-B8C187F3D89C}|solutionrelative:dotnet-ci.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|c:\\users\\hp\\source\\repos\\ereticarett\\ereticarett\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -144,13 +144,13 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "dotnet-ci.yml",
-              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\github\\workflows\\dotnet-ci.yml",
-              "RelativeDocumentMoniker": "EREticarett\\github\\workflows\\dotnet-ci.yml",
-              "ToolTip": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\github\\workflows\\dotnet-ci.yml",
-              "RelativeToolTip": "EREticarett\\github\\workflows\\dotnet-ci.yml",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAowCAAAABOAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\EREticarett\\dotnet-ci.yml",
+              "RelativeDocumentMoniker": "dotnet-ci.yml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\EREticarett\\dotnet-ci.yml",
+              "RelativeToolTip": "dotnet-ci.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
-              "WhenOpened": "2026-07-23T13:36:48.362Z",
+              "WhenOpened": "2026-07-24T08:57:50.777Z",
               "EditorCaption": ""
             },
             {
