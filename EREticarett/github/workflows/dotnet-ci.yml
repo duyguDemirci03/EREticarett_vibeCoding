@@ -1,0 +1,33 @@
+﻿name: .NET CI
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  pull_request:
+    branches:
+      - main
+      - master
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Kodu indir
+        uses: actions/checkout@v4
+
+      - name: .NET 8 kurulumu
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+
+      - name: Bağımlılıkları yükle
+        run: dotnet restore
+
+      - name: Projeyi derle
+        run: dotnet build --configuration Release --no-restore
+
+      - name: Testleri çalıştır
+        run: dotnet test --configuration Release --no-build --verbosity normal

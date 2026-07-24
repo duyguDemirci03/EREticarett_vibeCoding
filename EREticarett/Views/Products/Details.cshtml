@@ -1,0 +1,52 @@
+﻿@model EREticarett.Models.ProductDetail
+
+<div class="container py-5">
+    <div class="row">
+        <!-- Product Image -->
+        <div class="col-md-6">
+            <div class="card shadow-sm">
+                <img src="@Model.ImageUrl" class="card-img-top" alt="@Model.Name" style="object-fit: cover; max-height: 400px;">
+            </div>
+        </div>
+
+        <!-- Product Details -->
+        <div class="col-md-6">
+            <div class="card shadow-sm p-4">
+                <h2 class="card-title">@Model.Name</h2>
+                <h4 class="text-primary mb-3">@Model.Price.ToString("C")</h4>
+                <p class="card-text">@Model.Description</p>
+
+                <!-- Add to Cart Form -->
+                <form asp-controller="Cart" asp-action="AddToCart" method="post">
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" name="ProductId" value="@Model.Id" />
+                    <button type="submit" class="btn btn-success btn-lg mt-3">
+                        <i class="bi bi-cart-plus"></i> Add to Cart
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Shipping and Returns Section -->
+    <div class="row mt-5">
+        <div class="col-md-6">
+            <div class="card shadow-sm p-4">
+                <h4 class="card-title">Shipping Information</h4>
+                <p class="card-text">
+                    We offer fast and reliable shipping options. Orders are typically processed within 1-2 business days.
+                    Delivery times vary based on your location.
+                </p>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card shadow-sm p-4">
+                <h4 class="card-title">Return Policy</h4>
+                <p class="card-text">
+                    If you are not satisfied with your purchase, you can return the product within 30 days of delivery.
+                    Please ensure the item is in its original condition and packaging.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>

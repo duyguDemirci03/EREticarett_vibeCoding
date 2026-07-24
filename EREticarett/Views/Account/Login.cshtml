@@ -1,0 +1,40 @@
+﻿@model EREticarett.Models.AccountViewModel
+
+<div class="container d-flex align-items-center justify-content-center" style="min-height: 80vh;">
+    <div class="card shadow p-4" style="max-width: 400px; width: 100%;">
+        <h3 class="text-center mb-4">Giriş Yap</h3>
+        <form asp-controller="Account" asp-action="Login" method="post">
+            <div class="mb-3">
+                <label for="Email" class="form-label">E-Posta</label>
+                <input type="email" class="form-control" id="Email" name="Email" required autocomplete="username" />
+            </div>
+            <div class="mb-3">
+                <label for="Password" class="form-label">Şifre</label>
+                <div class="input-group">
+                    <input type="password" class="form-control" id="Password" name="Password" required autocomplete="current-password" />
+                    <button type="button" class="btn btn-outline-secondary" id="togglePassword">
+                        <i class="bi bi-eye"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="d-grid mb-3">
+                <button type="submit" class="btn btn-primary">Giriş Yap</button>
+            </div>
+            <div class="text-center">
+                Hesabın yoksa <a asp-controller="Account" asp-action="Register">Üye ol</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script>
+    const passwordInput = document.getElementById('Password');
+    const togglePasswordButton = document.getElementById('togglePassword');
+
+    // Toggle password visibility
+    togglePasswordButton.addEventListener('click', () => {
+        const type = passwordInput.type === 'password' ? 'text' : 'password';
+        passwordInput.type = type;
+        togglePasswordButton.innerHTML = type === 'password' ? '<i class="bi bi-eye"></i>' : '<i class="bi bi-eye-slash"></i>';
+    });
+</script>

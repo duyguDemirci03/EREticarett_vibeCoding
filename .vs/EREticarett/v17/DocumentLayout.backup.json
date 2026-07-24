@@ -1,0 +1,485 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\source\\repos\\EREticarett\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|c:\\users\\hp\\source\\repos\\ereticarett\\ereticarett\\github\\workflows\\dotnet-ci.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|solutionrelative:ereticarett\\github\\workflows\\dotnet-ci.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|c:\\users\\hp\\source\\repos\\ereticarett\\ereticarett\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|solutionrelative:ereticarett\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|c:\\users\\hp\\source\\repos\\ereticarett\\ereticarett\\models\\productdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|solutionrelative:ereticarett\\models\\productdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|c:\\users\\hp\\source\\repos\\ereticarett\\ereticarett\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|solutionrelative:ereticarett\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|c:\\users\\hp\\source\\repos\\ereticarett\\ereticarett\\views\\admin\\editproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|solutionrelative:ereticarett\\views\\admin\\editproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|c:\\users\\hp\\source\\repos\\ereticarett\\ereticarett\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|solutionrelative:ereticarett\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|c:\\users\\hp\\source\\repos\\ereticarett\\ereticarett\\views\\products\\category.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|solutionrelative:ereticarett\\views\\products\\category.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|c:\\users\\hp\\source\\repos\\ereticarett\\ereticarett\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|solutionrelative:ereticarett\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|c:\\users\\hp\\source\\repos\\ereticarett\\ereticarett\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|solutionrelative:ereticarett\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|c:\\users\\hp\\source\\repos\\ereticarett\\ereticarett\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|solutionrelative:ereticarett\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|c:\\users\\hp\\source\\repos\\ereticarett\\ereticarett\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|solutionrelative:ereticarett\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|c:\\users\\hp\\source\\repos\\ereticarett\\ereticarett\\views\\cart\\cartindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|solutionrelative:ereticarett\\views\\cart\\cartindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|c:\\users\\hp\\source\\repos\\ereticarett\\ereticarett\\views\\admin\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|solutionrelative:ereticarett\\views\\admin\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|c:\\users\\hp\\source\\repos\\ereticarett\\ereticarett\\views\\admin\\deleteproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|solutionrelative:ereticarett\\views\\admin\\deleteproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|c:\\users\\hp\\source\\repos\\ereticarett\\ereticarett\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|solutionrelative:ereticarett\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|c:\\users\\hp\\source\\repos\\ereticarett\\ereticarett\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|solutionrelative:ereticarett\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|c:\\users\\hp\\source\\repos\\ereticarett\\ereticarett\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|solutionrelative:ereticarett\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|c:\\users\\hp\\source\\repos\\ereticarett\\ereticarett\\models\\accountviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|solutionrelative:ereticarett\\models\\accountviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|c:\\users\\hp\\source\\repos\\ereticarett\\ereticarett\\models\\cartitemmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|solutionrelative:ereticarett\\models\\cartitemmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|c:\\users\\hp\\source\\repos\\ereticarett\\ereticarett\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|solutionrelative:ereticarett\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|c:\\users\\hp\\source\\repos\\ereticarett\\ereticarett\\data\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|solutionrelative:ereticarett\\data\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|c:\\users\\hp\\source\\repos\\ereticarett\\ereticarett\\data\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|solutionrelative:ereticarett\\data\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|c:\\users\\hp\\source\\repos\\ereticarett\\ereticarett\\data\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|solutionrelative:ereticarett\\data\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|c:\\users\\hp\\source\\repos\\ereticarett\\ereticarett\\controllers\\policycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|solutionrelative:ereticarett\\controllers\\policycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|c:\\users\\hp\\source\\repos\\ereticarett\\ereticarett\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|solutionrelative:ereticarett\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|c:\\users\\hp\\source\\repos\\ereticarett\\ereticarett\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|solutionrelative:ereticarett\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|c:\\users\\hp\\source\\repos\\ereticarett\\ereticarett\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|solutionrelative:ereticarett\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|c:\\users\\hp\\source\\repos\\ereticarett\\ereticarett\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E65A7EA-8A92-4518-B014-5D82292E842B}|EREticarett\\EREticarett.csproj|solutionrelative:ereticarett\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "dotnet-ci.yml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\github\\workflows\\dotnet-ci.yml",
+              "RelativeDocumentMoniker": "EREticarett\\github\\workflows\\dotnet-ci.yml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\github\\workflows\\dotnet-ci.yml",
+              "RelativeToolTip": "EREticarett\\github\\workflows\\dotnet-ci.yml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAowCAAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-07-23T13:36:48.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "EREticarett\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "EREticarett\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAuwJgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T12:09:18.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Category.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Views\\Products\\Category.cshtml",
+              "RelativeDocumentMoniker": "EREticarett\\Views\\Products\\Category.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Views\\Products\\Category.cshtml",
+              "RelativeToolTip": "EREticarett\\Views\\Products\\Category.cshtml",
+              "ViewState": "AgIAACwAAAAANTMzMzMLwDsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-21T12:15:05.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "EREticarett\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "EREticarett\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-21T12:27:18.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "EREticarett\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "EREticarett\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAEIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-21T12:15:40.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EditProduct.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Views\\Admin\\EditProduct.cshtml",
+              "RelativeDocumentMoniker": "EREticarett\\Views\\Admin\\EditProduct.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Views\\Admin\\EditProduct.cshtml",
+              "RelativeToolTip": "EREticarett\\Views\\Admin\\EditProduct.cshtml",
+              "ViewState": "AgIAAAAAAABAZmZmZmYkwDsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-21T07:33:17.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductDetail.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Models\\ProductDetail.cs",
+              "RelativeDocumentMoniker": "EREticarett\\Models\\ProductDetail.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Models\\ProductDetail.cs",
+              "RelativeToolTip": "EREticarett\\Models\\ProductDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T09:36:11.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "EREticarett\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "EREticarett\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAASwEgAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-21T07:37:52.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "EREticarett\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Controllers\\CartController.cs",
+              "RelativeToolTip": "EREticarett\\Controllers\\CartController.cs",
+              "ViewState": "AgIAACIAAACAmZmZmZknwEYAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T12:27:32.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "EREticarett\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "EREticarett\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAADkAAACAmZmZmZkrwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T07:30:20.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "EREticarett\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "EREticarett\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABIAAAAwMzMzMzM2wAAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T12:01:50.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CartIndex.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Views\\Cart\\CartIndex.cshtml",
+              "RelativeDocumentMoniker": "EREticarett\\Views\\Cart\\CartIndex.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Views\\Cart\\CartIndex.cshtml",
+              "RelativeToolTip": "EREticarett\\Views\\Cart\\CartIndex.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-21T12:16:00.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Products.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Views\\Admin\\Products.cshtml",
+              "RelativeDocumentMoniker": "EREticarett\\Views\\Admin\\Products.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Views\\Admin\\Products.cshtml",
+              "RelativeToolTip": "EREticarett\\Views\\Admin\\Products.cshtml",
+              "ViewState": "AgIAAAsAAACgmZmZmZkvwBcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-21T12:27:13.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DeleteProduct.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Views\\Admin\\DeleteProduct.cshtml",
+              "RelativeDocumentMoniker": "EREticarett\\Views\\Admin\\DeleteProduct.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Views\\Admin\\DeleteProduct.cshtml",
+              "RelativeToolTip": "EREticarett\\Views\\Admin\\DeleteProduct.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-21T07:33:15.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "EREticarett\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "EREticarett\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-21T07:10:59.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "EREticarett\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "EREticarett\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-21T12:28:52.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "EREticarett\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "EREticarett\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T07:31:23.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AccountViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Models\\AccountViewModel.cs",
+              "RelativeDocumentMoniker": "EREticarett\\Models\\AccountViewModel.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Models\\AccountViewModel.cs",
+              "RelativeToolTip": "EREticarett\\Models\\AccountViewModel.cs",
+              "ViewState": "AgIAAA8AAACAmZmZmZkZwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T07:31:10.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CartItemModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Models\\CartItemModel.cs",
+              "RelativeDocumentMoniker": "EREticarett\\Models\\CartItemModel.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Models\\CartItemModel.cs",
+              "RelativeToolTip": "EREticarett\\Models\\CartItemModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T07:31:17.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "EREticarett\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "EREticarett\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T07:30:40.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Data\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "EREticarett\\Data\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Data\\Entities\\User.cs",
+              "RelativeToolTip": "EREticarett\\Data\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T07:30:51.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Data\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "EREticarett\\Data\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Data\\Entities\\Product.cs",
+              "RelativeToolTip": "EREticarett\\Data\\Entities\\Product.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowBkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T12:12:09.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Data\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "EREticarett\\Data\\Entities\\Category.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Data\\Entities\\Category.cs",
+              "RelativeToolTip": "EREticarett\\Data\\Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T07:30:43.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PolicyController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Controllers\\PolicyController.cs",
+              "RelativeDocumentMoniker": "EREticarett\\Controllers\\PolicyController.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Controllers\\PolicyController.cs",
+              "RelativeToolTip": "EREticarett\\Controllers\\PolicyController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T07:30:31.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "EREticarett\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "EREticarett\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAABkAAAAAZmZmZmYmwCgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T07:30:23.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Views\\Products\\Details.cshtml",
+              "RelativeDocumentMoniker": "EREticarett\\Views\\Products\\Details.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Views\\Products\\Details.cshtml",
+              "RelativeToolTip": "EREticarett\\Views\\Products\\Details.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAABUPSoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-21T07:37:49.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Program.cs",
+              "RelativeDocumentMoniker": "EREticarett\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Program.cs",
+              "RelativeToolTip": "EREticarett\\Program.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAASwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T11:47:48.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "EREticarett\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\EREticarett\\EREticarett\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "EREticarett\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-21T07:38:31.366Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

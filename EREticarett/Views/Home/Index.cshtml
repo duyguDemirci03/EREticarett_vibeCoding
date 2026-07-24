@@ -1,0 +1,67 @@
+﻿@model IEnumerable<EREticarett.Data.Entities.Product>
+
+@{
+    ViewData["Title"] = "Ana Sayfa";
+}
+
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-md-3">
+            <h4>Kategoriler</h4>
+            <div class="list-group">
+                @foreach (var categoryName in ViewBag.CategoryNames)
+                {
+                    <a href="@Url.Action("Category", "Products", new { name = categoryName })" class="list-group-item list-group-item-action">
+                        @categoryName
+                    </a>
+                }
+            </div>
+        </div>
+        <div class="col-md-9">
+            <div class="row">
+                @if (Model != null && Model.Any())
+                {
+                    @foreach (var product in Model)
+                    {
+                        <div class="col-md-4 mb-4">
+                            <div class="card h-100">
+                                <a href="@Url.Action("Details", "Products", new { id = product.Id })">
+                                    <img src="@(string.IsNullOrEmpty(product.ImageUrl) ? "/images/default-product.png" : product.ImageUrl)" class="card-img-top" alt="@product.Name" style="height: 200px; object-fit: cover;">
+                                </a>
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title">@product.Name</h5>
+                                    <p class="card-text flex-grow-1">@product.Description</p>
+                                    <p class="card-text fw-bold fs-5">@product.Price.ToString("c")</p>
+
+                                    @if (product.IsInStock)
+                                    {
+                                        <span class="badge bg-success align-self-start">Stokta</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-danger align-self-start">Tükendi</span>
+                                    }
+                                </div>
+                                <div class="card-footer bg-transparent border-top-0">
+                                    <form asp-controller="Products" asp-action="AddToCart" method="post">
+                                        <input type="hidden" name="productId" value="@product.Id" />
+                                        <input type="hidden" name="quantity" value="1" />
+                                        <button type="submit" class="btn btn-primary w-100" disabled="@(!product.IsInStock)">
+                                            Sepete Ekle
+                                        </button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                }
+                else
+                {
+                    <div class="col">
+                        <p>Gösterilecek ürün bulunamadı.</p>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>
